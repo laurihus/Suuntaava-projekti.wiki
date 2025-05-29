@@ -1,5 +1,7 @@
 Suuntaav projekti tehtävät 4-5
 alempana näkyy kuvia tehtävien tekemisen kulusta.
+hakaluuksia tuotti muuttunut broker ja topic sekä oikeiden sovelluksien asentaminen.
+sovellus alkoi pyörimään hyvin ilman ongelmia. 
 
 ![tehtävä4 1](https://github.com/user-attachments/assets/05714dde-3ca0-4c8d-abac-b4b32556df39)
 ohjelma ajaminen pilveen tuotti alussa haasteita mutta lopulta sain onnistumaan.
