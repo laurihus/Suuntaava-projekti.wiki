@@ -11,3 +11,4 @@ ohjelma alkoi toimimaan moitteettomasti
 Yhdistin githubin herokuun
 
 ![tehtävä4 5](https://github.com/user-attachments/assets/8d3af92c-4591-4e6e-8ac5-c1bc3ca76151)
+kuva cicd filen ajamisesta
