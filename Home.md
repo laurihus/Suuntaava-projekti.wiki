@@ -16,5 +16,5 @@ Yhdistin githubin herokuun
 kuva cicd filen ajamisesta
 
 ![tehtävä 4 5](https://github.com/user-attachments/assets/66aece05-4809-40d4-a3fd-4e1d50cfa6cb)
-
+Ohjelma pyörii normaalisti ilman että on kaatunut.
 
