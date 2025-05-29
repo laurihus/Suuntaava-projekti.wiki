@@ -8,7 +8,13 @@ ohjelma ajaminen pilveen tuotti alussa haasteita mutta lopulta sain onnistumaan.
 ohjelma alkoi toimimaan moitteettomasti
 
 ![tehtävä4 3](https://github.com/user-attachments/assets/0ae4eaf3-6f03-4141-aef7-1ccd1c1ebed6)
+
+
 Yhdistin githubin herokuun
 
 ![tehtävä4 5](https://github.com/user-attachments/assets/8d3af92c-4591-4e6e-8ac5-c1bc3ca76151)
 kuva cicd filen ajamisesta
+
+![tehtävä 4 5](https://github.com/user-attachments/assets/66aece05-4809-40d4-a3fd-4e1d50cfa6cb)
+
+
